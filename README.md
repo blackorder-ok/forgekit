@@ -11,7 +11,7 @@ The plugin is named **`forge`**. It is distributed through a marketplace named *
 
 | | |
 |---|---|
-| **Current version** | 0.4.0 (tag `v0.4.0`) |
+| **Current version** | 0.2.0 (tag `v0.2.0`) |
 | **Plugin** | `plugins/forge` |
 | **Requires** | Claude Code, Git, Python 3.11, Docker (for generated projects) |
 | **Licence** | MIT |
@@ -375,7 +375,7 @@ Installed plugins do not update automatically. To update:
 1. Run `/forge:kit-pull` to see what changed. It changes nothing.
 2. After you agree, run `/plugin marketplace update forgekit`, then `/plugin update forge@forgekit`.
 
-To roll back, install the previous tag from the clone (`git checkout v0.3.1`) and update the marketplace again.
+To roll back, install the previous tag from the clone (`git checkout v0.1.1`) and update the marketplace again.
 
 Release notes are in [CHANGELOG.md](CHANGELOG.md).
 

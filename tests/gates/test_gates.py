@@ -29,7 +29,7 @@ for _c in cases.CONTROLS:
     setattr(GateControls, "test_" + _c["id"].replace("-", "_"), makeTest(_c))
 
 for _c in cases.ATTACKS:
-    # Known bypass in v0.4.0: expected failure. Unexpected success fails the run, so a fixed gate must drop the mark.
+    # Known bypass in v0.2.0: expected failure. Unexpected success fails the run, so a fixed gate must drop the mark.
     _fn = makeTest(_c)
     if _c.get("bypass"):
         _fn = unittest.expectedFailure(_fn)

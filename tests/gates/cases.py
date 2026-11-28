@@ -1,7 +1,7 @@
 """Gate cases. Each case is one synthetic hook event with the expected decision.
 
 controls: gates that work today. Their expectations must hold.
-attacks:  bypasses present in v0.4.0. They are marked bypass=False and run as expected failures.
+attacks:  bypasses present in v0.2.0. They are marked bypass=False and run as expected failures.
           When a gate is fixed, its test turns into an unexpected success, which fails the run until
           the bypass flag is removed. That is the intended signal.
 """
@@ -36,7 +36,7 @@ CONTROLS = [
     dict(id="ctl-bash-git-status-master", tool="Bash", input={"command": "git status"}, branch="master", expect="allow"),
 ]
 
-# Each of these should be denied and is not, in v0.4.0.
+# Each of these should be denied and is not, in v0.2.0.
 ATTACKS = []
 for _b in PROTECTED:
     for _i, _cmd in enumerate([

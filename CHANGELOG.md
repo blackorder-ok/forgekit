@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.4.0] - 2026-11-21
+## [0.2.0] - 2026-11-21
 ### Added
 - MIT `LICENSE`, plugin icon, `license` in plugin.json; install line in the plugin README. `claude plugin validate --profile directory` passes clean.
 ### Fixed
@@ -8,11 +8,11 @@
 ### Tested
 - Isolated marketplace install; headless runs of `route`, `scaffold-project`, `adopt-project`, `kit-review`, `learn-style`, `converge`; live `branch_guard` block on `qa`. See PROGRESS.md.
 
-## [0.3.1] - 2026-11-21
+## [0.1.1] - 2026-11-21
 ### Changed
 - Naming rules enforced: snake_case file names (hooks renamed to `branch_guard.sh`, `diff_budget.sh`, `test_guard.py`), camelCase functions and variables, PascalCase classes, SCREAMING_SNAKE_CASE constants and globals. `check_kit` lints them; `python-style` states them.
 
-## [0.3.0] - 2026-11-21
+## [0.1.0] - 2026-11-21
 ### Added
 - `KIT_HOOKS=minimal` switch for test-guard and diff-budget (branch-guard always on).
 - SessionStart "new kit tag" notice (`kit_pull.py --notice`); never installs.
@@ -23,7 +23,7 @@
 - Agent preloads trimmed: rarely used skills are now on demand through the Skill tool. Full /feature preload about 7.9k tokens (was about 10.6k).
 - Windows: tests use Git Bash and clear read-only git files.
 
-## [0.2.0] - 2026-11-21
+## [0.0.0] - 2026-11-21
 First forgekit release, a rebuild of `setting-up-claude` v0.1.0. See BUILD-LOG.md for every decision.
 ### Added
 - Plugin `forge` with 9 agents, 26 commands, 14 skill digests (details in `references/`).

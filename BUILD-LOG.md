@@ -25,7 +25,7 @@ Date of build: 2026-11-21. Builder: Claude (session with file bridge only; see "
 | D10 | Hook scripts and plugin scripts in Python/bash, stdlib only | Nothing to install. |
 | D11 | Templates (Docker/CI) copied unchanged | They were your tested-in-design assets; rewriting without running them would add risk. Added only `templates/project/`. |
 | D12 | No LICENSE | Your choice to make; noted in FUTURE.md. |
-| D13 | Version 0.2.0 | Continues from the old kit's v0.1.0. |
+| D13 | Version 0.0.0 | Continues from the old kit's v0.1.0. |
 
 ## Timeline
 1. **Read source.** Staged and read the old kit: 13 agents, 17 commands, 17 skills, 11 templates, scripts. Measured sizes.
@@ -67,4 +67,4 @@ Date of build: 2026-11-21. Builder: Claude (session with file bridge only; see "
 - `docs/` has FUTURE.md only; the old `PLUGIN-PLAN.md`/`REBUILD-PLAN.md` were not carried over (superseded by this README and the plan artifact).
 
 ## Update log
-- 2026-11-21 v0.2.0: initial build.
+- 2026-11-21 v0.0.0: initial build.
