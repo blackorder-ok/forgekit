@@ -332,18 +332,17 @@ Budgets are enforced in CI. `python tools/check_kit.py --tokens` fails if a skil
 ```bash
 git clone https://github.com/blackorder-ok/forgekit.git
 cd forgekit
-python -m pip install pytest
 ```
 
 ### Checks
 
 ```bash
 python tools/check_kit.py --tokens          # structure, rules, budgets
-python -m pytest tests -q                   # 35 tests
+python -m unittest discover -s tests -p "test_*.py"   # 139 tests
 claude plugin validate ./plugins/forge      # plugin manifest
 ```
 
-Expected results: `check_kit: OK`, `35 passed`.
+Expected results: `check_kit: OK`, `Ran 139 tests`, `OK (skipped=1)`.
 
 Continuous integration runs the first two on every push and pull request ([`.github/workflows/kit-ci.yml`](.github/workflows/kit-ci.yml)).
 
@@ -369,6 +368,8 @@ To add a unit that was first made in `~/.claude`, use `/forge:kit-status` and th
 ## Updating and versioning
 
 Versions follow Semantic Versioning. The version is recorded in three places that must agree: `kit.json`, `plugins/forge/.claude-plugin/plugin.json`, and the top entry of `CHANGELOG.md`.
+
+Work lands on `develop` through `feature/*` branches; `develop` is the default branch. `master` holds released code. Each release is an annotated `vX.Y.Z` tag on `master`. Tags are never moved or deleted; a bad release gets a new patch version.
 
 Installed plugins do not update automatically. To update:
 

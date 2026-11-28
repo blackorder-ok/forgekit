@@ -47,7 +47,7 @@ Slash commands, each a Markdown file. Claude Code exposes each file as `/forge:<
 - Keep the frontmatter `description` to one sentence; `check_kit` requires it.
 - Name only agents and commands that exist.
 - Keep each file within its byte budget in `kit.json` (default 3,800 bytes; `scaffold-project` has an override).
-- Run `python tools/check_kit.py --tokens` and `python -m pytest tests -q`.
+- Run `python tools/check_kit.py --tokens` and `python -m unittest discover -s tests -p "test_*.py"`.
 
 ## Related
 

@@ -27,7 +27,7 @@ The nine subagents that do focused work for the commands. Each agent is one Mark
 
 1. Keep the frontmatter valid; `check_kit` reads `name`, `description` and `skills`.
 2. Only list skills that exist in `skills/`.
-3. Run `python tools/check_kit.py --tokens` and `python -m pytest tests -q`.
+3. Run `python tools/check_kit.py --tokens` and `python -m unittest discover -s tests -p "test_*.py"`.
 4. Note the change in `CHANGELOG.md`.
 
 ## Related

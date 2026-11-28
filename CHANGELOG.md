@@ -6,7 +6,7 @@
 ### Fixed
 - `/forge:adopt-project` no longer runs `/forge:doctor` (its checks assume a kit-scaffolded stack and started containers in a plain repo); it checks only git and Python.
 ### Tested
-- Isolated marketplace install; headless runs of `route`, `scaffold-project`, `adopt-project`, `kit-review`, `learn-style`, `converge`; live `branch_guard` block on `qa`. See PROGRESS.md.
+- Isolated marketplace install; headless runs of `route`, `scaffold-project`, `adopt-project`, `kit-review`, `learn-style`, `converge`; live `branch_guard` block on `qa`.
 
 ## [0.1.1] - 2026-11-21
 ### Changed

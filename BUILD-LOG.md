@@ -24,7 +24,7 @@ Date of build: 2026-11-21. Builder: Claude (session with file bridge only; see "
 | D9 | Hooks log blocks to `~/.kit/inbox` | Gives `kit-review` real evidence of repeated mistakes without any model call. |
 | D10 | Hook scripts and plugin scripts in Python/bash, stdlib only | Nothing to install. |
 | D11 | Templates (Docker/CI) copied unchanged | They were your tested-in-design assets; rewriting without running them would add risk. Added only `templates/project/`. |
-| D12 | No LICENSE | Your choice to make; noted in FUTURE.md. |
+| D12 | No LICENSE | Your choice to make; noted in FUTURE.md. Resolved in 0.2.0: MIT LICENSE added. |
 | D13 | Version 0.0.0 | Continues from the old kit's v0.1.0. |
 
 ## Timeline
